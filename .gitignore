@@ -1,0 +1,4 @@
+.env
+.venv/
+contracts/
+__pycache__/
